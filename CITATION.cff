@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "TSA-LOAC-NOF: code and data for identification-based locally optimal adaptive control of TSA natural gas dehydration"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+authors:
+  - family-names: Sevinov
+    given-names: Jasur
+    affiliation: Tashkent State Technical University
+  - family-names: Siddikov
+    given-names: Isamiddin
+    affiliation: Tashkent State Technical University
+  - family-names: Nashvandova
+    given-names: Gulruxsor
+    affiliation: Tashkent State Technical University
+  - family-names: Mamirov
+    given-names: Uktam
+    affiliation: Tashkent State Technical University
+  - family-names: Bobomurodov
+    given-names: Nasriddin
+    affiliation: Tashkent State Technical University
+  - family-names: Abdusalomov
+    given-names: Akmalbek
+    affiliation: Balikesir University
+keywords:
+  - adaptive control
+  - pivoted LDL factorization
+  - temperature-swing adsorption
+  - natural gas dehydration

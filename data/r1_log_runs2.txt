@@ -1,0 +1,7 @@
+﻿runs2a 20 runs 21 s
+N50 gamma sweep 24 runs 57 s
+N50 selected gamma 0.001
+N50 main 80 runs 158 s
+NI gamma sweep 24 runs 31 s
+NI selected gamma 0.001
+NI main 80 runs 82 s
